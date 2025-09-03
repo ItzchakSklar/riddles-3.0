@@ -1,0 +1,32 @@
+header{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(42, 202, 255);
+    align-items: center;
+
+}
+
+#links{
+    display: flex;
+    align-self: flex-start;
+    padding: 0.5rem;
+    gap: 0.5rem;
+    
+
+}
+
+#titel{
+    font-size: 2rem;
+    color: rgb(30, 0, 255);
+}
+
+.home-link{
+    background-color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.home-link:hover{
+    background-color: green;
+}
